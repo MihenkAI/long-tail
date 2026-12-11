@@ -1,7 +1,7 @@
 # Long Tail: KOL calls on small Solana tokens, checked with CoinGecko onchain data
 
 **Live:** https://app.mihenkai.com/long-tail
-**Demo video (under 2 minutes):** _link added on upload_
+**Demo video (2 min 24 s):** https://youtu.be/u3ndQJRuLrA
 **Track:** Trading & Financial Markets · [Long Tail](https://superteam.fun/earn/hackathon/long-tail), the CoinGecko API x Superteam hackathon on Solana
 **Built by:** [Mihenk AI](https://mihenkai.com)
 
